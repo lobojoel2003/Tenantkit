@@ -41,8 +41,10 @@
 								href={switchTo(option.code)}
 								hreflang={option.code}
 								lang={option.code}
-								data-sveltekit-noscroll>{option.name}</a
+								data-sveltekit-noscroll
 							>
+								{option.name}
+							</a>
 						{/if}
 					{/each}
 				</li>

@@ -69,9 +69,9 @@
 		<h2>{i18n.t('about.contributeTitle')}</h2>
 		<p>{i18n.t('about.contribute1')}</p>
 		<p>
-			<a class="button" href={CONTENT_GUIDE} rel="external noopener"
-				>{i18n.t('about.contributeLink')}</a
-			>
+			<a class="button" href={CONTENT_GUIDE} rel="external noopener">
+				{i18n.t('about.contributeLink')}
+			</a>
 		</p>
 	</section>
 

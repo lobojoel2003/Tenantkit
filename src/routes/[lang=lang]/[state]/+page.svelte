@@ -82,11 +82,11 @@
 					<li>
 						<strong>{i18n.date(holiday.date, 'medium')}</strong>
 						{holiday.name[i18n.locale] ?? holiday.name.en}
-						{#if holiday.actual}<span class="muted small"
-								>{i18n.t('state.holidaysObserved', {
+						{#if holiday.actual}<span class="muted small">
+								{i18n.t('state.holidaysObserved', {
 									date: i18n.date(holiday.actual, 'medium')
-								})}</span
-							>{/if}
+								})}
+							</span>{/if}
 					</li>
 				{/each}
 			</ul>
@@ -97,12 +97,12 @@
 			<Citations citations={j.sources} />
 		{/if}
 		<p class="button-row">
-			<a class="button secondary" href={issueUrl} rel="external noopener"
-				>{i18n.t('state.suggest')}</a
-			>
-			<a href={data.files[0]?.url.replace(/\/[^/]+$/, '')} rel="external noopener"
-				>{i18n.t('state.edit')}</a
-			>
+			<a class="button secondary" href={issueUrl} rel="external noopener">
+				{i18n.t('state.suggest')}
+			</a>
+			<a href={data.files[0]?.url.replace(/\/[^/]+$/, '')} rel="external noopener">
+				{i18n.t('state.edit')}
+			</a>
 		</p>
 	</section>
 </div>

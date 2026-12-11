@@ -26,9 +26,9 @@
 	<ul>
 		{#each LOCALES as option (option.code)}
 			<li>
-				<a class="button" href={paths.home(option.code)} lang={option.code} hreflang={option.code}
-					>{option.name}</a
-				>
+				<a class="button" href={paths.home(option.code)} lang={option.code} hreflang={option.code}>
+					{option.name}
+				</a>
 			</li>
 		{/each}
 	</ul>

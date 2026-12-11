@@ -255,9 +255,10 @@
 
 				<div class="button-row nav-buttons">
 					{#if step > 0}
-						<button type="button" class="button secondary" onclick={() => go(step - 1)}
-							><Icon name="back" /> {i18n.t('letter.back')}</button
-						>
+						<button type="button" class="button secondary" onclick={() => go(step - 1)}>
+							<Icon name="back" />
+							{i18n.t('letter.back')}
+						</button>
 					{/if}
 					<button type="button" class="button" onclick={next} data-testid="next-step">
 						{step === steps.length - 2 ? i18n.t('letter.toReview') : i18n.t('letter.next')}
@@ -274,9 +275,9 @@
 						<ul>
 							{#each missingFields as field (field.id)}
 								<li>
-									<button type="button" class="link" onclick={() => go(stepOfField(field.id))}
-										>{field.label}</button
-									>
+									<button type="button" class="link" onclick={() => go(stepOfField(field.id))}>
+										{field.label}
+									</button>
 								</li>
 							{/each}
 						</ul>
@@ -311,15 +312,18 @@
 						<Icon name="download" />
 						{busy ? i18n.t('letter.making') : i18n.t('letter.download')}
 					</button>
-					<button type="button" class="button secondary" onclick={() => window.print()}
-						><Icon name="print" /> {i18n.t('letter.print')}</button
-					>
-					<button type="button" class="button secondary" onclick={copyText}
-						><Icon name="copy" /> {i18n.t('letter.copy')}</button
-					>
-					<button type="button" class="button secondary" onclick={downloadText}
-						><Icon name="letter" /> {i18n.t('letter.downloadText')}</button
-					>
+					<button type="button" class="button secondary" onclick={() => window.print()}>
+						<Icon name="print" />
+						{i18n.t('letter.print')}
+					</button>
+					<button type="button" class="button secondary" onclick={copyText}>
+						<Icon name="copy" />
+						{i18n.t('letter.copy')}
+					</button>
+					<button type="button" class="button secondary" onclick={downloadText}>
+						<Icon name="letter" />
+						{i18n.t('letter.downloadText')}
+					</button>
 				</div>
 				<p class="status" role="status">{message}</p>
 
@@ -340,9 +344,10 @@
 				{/if}
 
 				<div class="button-row">
-					<button type="button" class="button secondary" onclick={() => go(step - 1)}
-						><Icon name="back" /> {i18n.t('letter.back')}</button
-					>
+					<button type="button" class="button secondary" onclick={() => go(step - 1)}>
+						<Icon name="back" />
+						{i18n.t('letter.back')}
+					</button>
 				</div>
 			{/if}
 		</div>
@@ -356,9 +361,10 @@
 					<span class="help">{i18n.t('letter.rememberHelp')}</span>
 				</span>
 			</label>
-			<button type="button" class="link danger" onclick={clearAnswers}
-				><Icon name="trash" size={16} /> {i18n.t('letter.clear')}</button
-			>
+			<button type="button" class="link danger" onclick={clearAnswers}>
+				<Icon name="trash" size={16} />
+				{i18n.t('letter.clear')}
+			</button>
 		</div>
 	</div>
 

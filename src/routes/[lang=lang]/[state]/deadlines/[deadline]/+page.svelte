@@ -34,9 +34,10 @@
 	<div class="layout">
 		<div class="main">
 			<p class="tags">
-				{#if d.urgent}<span class="badge urgent"
-						><Icon name="alert" size={14} /> {i18n.t('badge.urgent')}</span
-					>{/if}
+				{#if d.urgent}<span class="badge urgent">
+						<Icon name="alert" size={14} />
+						{i18n.t('badge.urgent')}
+					</span>{/if}
 				<span class="badge">{i18n.t(`kind.${d.kind}`)}</span>
 				<span class="badge">{j.name}</span>
 			</p>
