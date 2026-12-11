@@ -41,8 +41,10 @@
 			<legend>
 				{field.label}
 				{#if field.required}<span class="required" aria-hidden="true">*</span><span
-						class="visually-hidden">({i18n.t('letter.required')})</span
-					>{/if}
+						class="visually-hidden"
+					>
+						({i18n.t('letter.required')})
+					</span>{/if}
 			</legend>
 			{#if field.help}<span class="help" id="{id}-help">{field.help}</span>{/if}
 			{#each field.options ?? [] as option (option.value)}
@@ -62,8 +64,10 @@
 		<label for={id}>
 			{field.label}
 			{#if field.required}<span class="required" aria-hidden="true">*</span><span
-					class="visually-hidden">({i18n.t('letter.required')})</span
-				>{/if}
+					class="visually-hidden"
+				>
+					({i18n.t('letter.required')})
+				</span>{/if}
 		</label>
 		{#if field.help}<span class="help" id="{id}-help">{field.help}</span>{/if}
 		{#if field.type === 'textarea'}

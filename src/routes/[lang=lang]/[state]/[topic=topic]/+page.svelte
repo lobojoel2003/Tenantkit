@@ -41,17 +41,15 @@
 					<li>
 						<a class="card card-link item" href={paths.deadline(i18n.locale, j.id, deadline.id)}>
 							<span class="tags">
-								{#if deadline.urgent}<span class="badge urgent"
-										><Icon name="alert" size={14} /> {i18n.t('badge.urgent')}</span
-									>{/if}
+								{#if deadline.urgent}<span class="badge urgent">
+										<Icon name="alert" size={14} />
+										{i18n.t('badge.urgent')}
+									</span>{/if}
 								<span class="badge">{i18n.t(`kind.${deadline.kind}`)}</span>
-								<span class="badge"
-									><Icon name="clock" size={14} />
-									{i18n.tn(
-										`unit.${deadline.period.unit}` as PluralKey,
-										deadline.period.amount
-									)}</span
-								>
+								<span class="badge">
+									<Icon name="clock" size={14} />
+									{i18n.tn(`unit.${deadline.period.unit}` as PluralKey, deadline.period.amount)}
+								</span>
 							</span>
 							<h3>{deadline.title}</h3>
 							<p>{deadline.summary}</p>

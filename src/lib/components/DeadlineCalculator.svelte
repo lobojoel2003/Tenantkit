@@ -109,12 +109,12 @@
 <section class="calculator card" aria-labelledby="calculator-title">
 	<h2 id="calculator-title"><Icon name="calendar" /> {i18n.t('deadline.calculator')}</h2>
 	<p class="period">
-		<strong
-			>{periodText(
+		<strong>
+			{periodText(
 				(selected?.period ?? deadline.period).unit,
 				(selected?.period ?? deadline.period).amount
-			)}</strong
-		>
+			)}
+		</strong>
 	</p>
 
 	<div class="field">

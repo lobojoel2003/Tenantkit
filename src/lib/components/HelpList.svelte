@@ -10,8 +10,10 @@
 	{#each help as item (item.url + item.name)}
 		<li class="card">
 			<h3>
-				<a href={item.url} rel="external noopener">{item.name} <Icon name="external" size={15} /></a
-				>
+				<a href={item.url} rel="external noopener">
+					{item.name}
+					<Icon name="external" size={15} />
+				</a>
 			</h3>
 			<p>{item.description}</p>
 			{#if item.phone}

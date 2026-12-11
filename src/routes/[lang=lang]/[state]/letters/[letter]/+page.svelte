@@ -48,9 +48,10 @@
 				<ul class="related">
 					{#each data.related as deadline (deadline.id)}
 						<li>
-							<a href={paths.deadline(i18n.locale, j.id, deadline.id)}
-								><Icon name="calendar" size={18} /> {deadline.title}</a
-							>
+							<a href={paths.deadline(i18n.locale, j.id, deadline.id)}>
+								<Icon name="calendar" size={18} />
+								{deadline.title}
+							</a>
 							{#if deadline.urgent}<span class="badge urgent">{i18n.t('badge.urgent')}</span>{/if}
 						</li>
 					{/each}

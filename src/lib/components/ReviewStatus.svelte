@@ -31,9 +31,9 @@
 			{jurisdiction.status === 'reviewed'
 				? i18n.t('status.reviewedLong', { reviewers: jurisdiction.reviewedBy.join(', ') })
 				: i18n.t('status.draftLong')}
-			<span class="muted"
-				>{i18n.t('status.lastChecked', { date: i18n.date(jurisdiction.lastReviewed) })}</span
-			>
+			<span class="muted">
+				{i18n.t('status.lastChecked', { date: i18n.date(jurisdiction.lastReviewed) })}
+			</span>
 		</p>
 	</div>
 {/if}
